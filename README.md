@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mohammed Sarfaraz Ali</h1>
-<h3 align="center">A passionate frontend developer from Hyderabad, India</h3>
+<h3 align="center">Full Stack Developer from Hyderabad, India: business websites, web apps and admin dashboards</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mdsarfarazali25&label=Profile%20views&color=0e75b6&style=flat" alt="mdsarfarazali25" /> </p>
 
@@ -7,11 +7,13 @@
 
 - 🌱 I’m currently learning **Node.js**
 
+- 🌐 Portfolio and case studies: [sarfaraz.dev](https://sarfaraz.dev)
+
 - 👨‍💻 All of my projects are available at [https://github.com/mdsarfarazali25/](https://github.com/mdsarfarazali25/)
 
 - 💬 Ask me about **React**
 
-- 📫 How to reach me **mdsarfarazali025@gmail.com**
+- 📫 How to reach me **email@sarfaraz.dev**
 
 - ⚡ Fun fact **I think I am friendly**
 
